@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Rebuild an editable NoiseLab extension from release data plus repository source."""
 from pathlib import Path
 from zipfile import ZipFile,ZIP_DEFLATED
@@ -11,16 +12,19 @@ def main(src,dest):
     addon=root/'addon'
     local={p.relative_to(addon).as_posix():p for p in addon.rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix not in ('.pyc','.blend1')}
     manifest='NoiseLab/QA/SHA256SUMS.txt'
+    notices=('LICENSE','LICENSES/CC-BY-4.0.txt','ATTRIBUTION.md')
     with ZipFile(src) as original,ZipFile(dest,'x') as out:
         hashes={}
         assert set(local)<=set(original.namelist())
         for info in original.infolist():
             name=info.filename
-            if name==manifest:continue
+            if name==manifest or name in notices:continue
             data=local[name].read_bytes() if name in local else original.read(info)
             if name.endswith('.py'):compile(data,name,'exec')
             if name.startswith('NoiseLab/'):hashes[name[9:]]=digest(data)
             out.writestr(name,data,compress_type=info.compress_type)
+        for name in notices:
+            out.writestr(name,(root/name).read_bytes(),compress_type=ZIP_DEFLATED)
         out.writestr(manifest,''.join(hashes[k]+'  '+k+'\n' for k in sorted(hashes)),compress_type=ZIP_DEFLATED)
     with ZipFile(dest) as out:assert out.testzip() is None
     print('Built',dest)

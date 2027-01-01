@@ -6,6 +6,8 @@
 
 上方是 40 秒无声循环预览。点击画面可下载带配乐的完整 MP4。
 
+**代码** [GPL-3.0-or-later](LICENSE)　·　**原创素材** [CC BY 4.0](LICENSES/CC-BY-4.0.txt)　·　[商用与署名示例](ATTRIBUTION.md)
+
 ## 268 套材质与特效同场展示
 
 打开 [NoiseLab_268_Studio.zip](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab_268_Studio.zip) 中的 `NoiseLab_268_Studio.blend`，第一个场景就能看到全部 268 套预设，含 64 套 NPR。右下角展示 16 组噪波。选中样例后可以在修改器面板调参，也可以从右上角切换到 A–H 分类场景或独立噪波场景。
@@ -72,3 +74,18 @@
 - [资产生成脚本](addon/NoiseLab/source/) 包含节点配方、预览渲染与复测逻辑。[重建说明](addon/NoiseLab/source/README.md) 适用于已解压的完整工程副本。
 - 运行 `python tools/assemble.py 路径/NoiseLab-4.0.2.zip 输出文件.zip`，使用校验通过的发行包提供素材，叠加仓库源码并重建本地插件。输出文件须使用新名称。
 - [发行包校验值](SHA256SUMS.txt) 可用于下载后的完整性检查。
+
+## 许可与署名
+
+| 内容 | 许可 | 使用说明 |
+| --- | --- | --- |
+| Blender 插件、生成脚本和打包工具的 Python 代码 | [GPL-3.0-or-later](LICENSE) | 可商用、修改和再分发。分发时请保留许可声明、附上协议全文，并按 GPL 要求提供对应源码。 |
+| 268 套原创材质与特效预设、16 组噪波节点、`.blend` 工程中的原创素材 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) | 可商用、修改和再分发。公开分享原件或改编版本时，请署名 MyRemme、保留来源和协议链接，并标明所做修改。 |
+
+可直接复制这行署名，改编后请补充修改说明。
+
+> [NoiseLab](https://github.com/MyRemme/NoiseLab-Blender) 由 MyRemme 创作，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。
+
+宣传视频、配乐及第三方内容不在上述素材授权范围内。详见[授权范围与中英文署名示例](ATTRIBUTION.md)。
+
+原版 v4.0.2 压缩包保持不变，可另行下载[离线许可包](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab_Licenses.zip)，内含两份协议全文及署名示例。使用本仓库的 `tools/assemble.py` 重建插件时会自动附带这三个文件。
