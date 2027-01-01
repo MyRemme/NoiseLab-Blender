@@ -1,12 +1,35 @@
 # NoiseLab for Blender
 
-**268 套程序化材质与特效，64 套 NPR，16 组噪波。** 适用 Blender 5.2 和 5.3，已在 5.2.2 LTS 与 5.3.1 验证安装。
+[![NoiseLab 4.0.2 展示视频，点击下载有声完整版](docs/showcase/NoiseLab_402_Showcase.webp)](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab_402_Showcase.mp4)
 
-![211 午夜剪影与 247 粉彩粉尘，下排是四种头雕风格](examples/NPR_211_247.png)
+**[下载有声展示视频 · 1080p](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab_402_Showcase.mp4)**　·　[下载 268 套同场景工程](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab_268_Studio.zip)　·　[安装 Blender 插件](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab-4.0.2.zip)
 
-[下载 4.0.2 发布包](https://github.com/MyRemme/NoiseLab-Blender/releases/tag/v4.0.2) · [直接打开六套 NPR 展示工程](examples/NPR_211_247.blend) · [查看全部预设](CATALOG.md)
+上方是 40 秒无声循环预览。点击画面可下载带配乐的完整 MP4。
+
+## 268 套材质与特效同场展示
+
+打开 [NoiseLab_268_Studio.zip](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab_268_Studio.zip) 中的 `NoiseLab_268_Studio.blend`，第一个场景就能看到全部 268 套预设，含 64 套 NPR。右下角展示 16 组噪波。选中样例后可以在修改器面板调参，也可以从右上角切换到 A–H 分类场景或独立噪波场景。
+
+[![Blender 实机截图，默认全景场景中选中了 211 午夜剪影](docs/showcase/Blender_268.png)](docs/showcase/Blender_268.png)
+
+[放大 Blender 截图](docs/showcase/Blender_268.png)　·　[查看 5760 × 2976 全景实渲](docs/showcase/Studio_268.jpg)　·　[查看 6144 × 7474 编号图册](docs/showcase/overview.jpg)　·　[搜索预设目录](CATALOG.md)
+
+总览默认用工作台顶点色快速显示。按 **F12** 可渲染完整材质。想单独调整某个特效，可在对应的分类场景中查看，减少同时加载的材质数量。已在 Blender 5.2.2 LTS 和 5.3.1 重开验证。
+
+### 分区大图
+
+| 分类 | 套数 | 分类 | 套数 |
+| --- | ---: | --- | ---: |
+| [A　实体与自然](docs/showcase/A.jpg) | 36 | [E　地表与造物](docs/showcase/E.jpg) | 32 |
+| [B　环境与流动](docs/showcase/B.jpg) | 32 | [F　能量与流体](docs/showcase/F.jpg) | 32 |
+| [C　艺术与工艺](docs/showcase/C.jpg) | 38 | [G　NPR 卡通光影](docs/showcase/G.jpg) | 32 |
+| [D　科技与幻想](docs/showcase/D.jpg) | 34 | [H　NPR 笔触与版画](docs/showcase/H.jpg) | 32 |
 
 ## 快速体验
+
+[![211 午夜剪影与 247 粉彩粉尘，下排是四种头雕风格](examples/NPR_211_247.png)](examples/NPR_211_247.blend)
+
+[下载六套 NPR 展示工程](examples/NPR_211_247.blend)　·　[全部 4.0.2 发布文件](https://github.com/MyRemme/NoiseLab-Blender/releases/tag/v4.0.2)
 
 1. 用 Blender 打开 `examples/NPR_211_247.blend`。工程已内置材质和几何节点，按空格播放或暂停。
 2. 选中左上角的 211 调整月盘半径、掠过距离和轮廓强度。选中右上角的 247 调整粉点密度、揉擦半径和粉层浓度。
@@ -20,6 +43,7 @@
 | --- | --- |
 | [NoiseLab-4.0.2.zip](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab-4.0.2.zip) | 完整插件。在偏好设置里选择「从磁盘安装」，直接选择 ZIP。3D 视图按 N 打开 NoiseLab 侧栏。 |
 | [NoiseLab_v4.0.2_Final.zip](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab_v4.0.2_Final.zip) | 完整工程、14 条本地视频、源码、预览和复测数据。解压后打开 NoiseLab/index.html，也可直接注册 NoiseLab 目录为资产库。 |
+| [NoiseLab_268_Studio.zip](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab_268_Studio.zip) | 同一场景展示全部 268 套预设与 16 组噪波。另保留 9 个分类场景，附实机截图、全景渲染和 8 张分类大图。 |
 | [NoiseLab_All_268.zip](https://github.com/MyRemme/NoiseLab-Blender/releases/download/v4.0.2/NoiseLab_All_268.zip) | 合并为一个 .blend，含 9 个场景。用场景下拉框切换 A–H 和噪波示例。 |
 
 插件 4.0.2 沿用资产库名称 **NoiseLab 4.0**。每套提供材质、FX 修改器和成套对象。16 组噪波各有着色器与几何节点版本，共 836 项原生资产。已追加进旧工程的本地对象会保留旧效果。
