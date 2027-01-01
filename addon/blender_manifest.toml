@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "noiselab_assets"
-version = "4.0.1"
+version = "4.0.2"
 name = "NoiseLab"
 tagline = "Browse 268 procedural looks, animated effects and NPR shaders"
 maintainer = "NoiseLab"

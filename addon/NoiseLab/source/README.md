@@ -1,4 +1,4 @@
-# 4.0.1　新增资产的重建与复测
+# 4.0.2　新增资产的重建与复测
 
 以下命令在独立的 NoiseLab 工程目录副本内执行。Blender 使用 5.2.2 LTS 后台模式。普通 Python 使用 Pillow、NumPy，视频编码使用 FFmpeg。原版 01_Noise.blend 和 A–D 作为固定输入保留，使用说明_31.md 与 [原版源文件说明](README_31.md) 适用于旧资产。
 
@@ -18,3 +18,11 @@
 - 将 source/All 内的两份生成与校验脚本复制到 R401/All 下，在 Blender 后台依次运行 build_all.py 和 check_all.py 可生成单文件合集。请将旧版单文件放在 R40/All/NoiseLab_268.blend。
 - 验证脚本 source/regression.py 复制到 R401/verify 内运行。将 BLENDER_USER_CONFIG 设成 R401/verify 下独立的 config 绝对路径，然后按该脚本开头的命令执行。核对报告在 QA/NPR_401 内。
 
+
+## 4.0.2 复测与定向重建
+
+4.0.2 配方已写入 build40.py 和 extra_ef.py。要对旧工程的独立副本进行定向修复，在 R402/NoiseLab 下使用本版源码，保留 R401/NoiseLab 作为旧版参照。
+
+1. 用 Blender 后台运行 source/revise402.py -- E F 和 source/render40.py -- stills E F。普通 Python 运行 source/atlas40.py --targeted E F，随后 Blender 后台运行 source/refresh402.py -- E F。操作会保存两个工作副本。再按第 4 步重建 E F 两部影片。
+2. Blender 运行 source/proof402.py -- E F。普通 Python 依次运行 source/compare402.py 和 source/movieproof402.py --ffmpeg ffmpeg，生成材质与完整 FX 的图版和视频原帧核对。
+3. 将 source/regression402.py 和 source/shape402.py 复制到 R402/verify，分别更名为 regression.py、shape.py。使用独立的 Blender 后台配置，按各自文件开头的命令运行。单文件构建参照上一版，将生成脚本放在 R402/All。图像和报告在 QA/EF_402 下。

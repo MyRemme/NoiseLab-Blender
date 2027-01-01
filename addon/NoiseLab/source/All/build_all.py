@@ -10,7 +10,7 @@ CAT=HERE/'blender_assets.cats.txt'
 B=bpy.data
 start=time.monotonic()
 def say(*x):print(round(time.monotonic()-start,1),*x,flush=True)
-guide="""NoiseLab 4.0.1 · 全预设合集
+guide="""NoiseLab 4.0.2 · 全预设合集
 用 Blender 5.2.2 或更新版本打开 NoiseLab_268.blend。在右上角场景下拉框切换八大类 A–H 及独立噪波示例。每个大类只加载一页到当前视图，可在大纲视图按小类隐藏不需要的集合。
 初始为平面光照的顶点色快速预览。Z → 材质预览查看完整材质与描边，F12 渲染当前场景。按空格播放，选中对象，在扳手页调节修改器。NPR 使用内置方向光，调节光向角、光源仰角和描边宽度。
 共 268 套物体、268 个材质、268 个几何特效，16 组噪波各含 SN 和 GN 版本。若本机已装 NoiseLab 插件，无需再次注册。单独作为资产库时，将工程和 blender_assets.cats.txt 放在同一目录，偏好设置 → 文件路径 → 资产库，添加这个目录。在高面数网格上单独使用旧版 A–D 特效时要注意原生细分默认值，建议通过 NoiseLab 插件添加。
@@ -62,7 +62,7 @@ def build():
     n=sum(1 for target in [B.node_groups,B.objects,B.materials] for x in target if x.asset_data)
     say('assets',n)
     assert n==836,n
-    t=B.texts.new('START · NoiseLab 4.0.1');t.write(guide+'\n')
+    t=B.texts.new('START · NoiseLab 4.0.2');t.write(guide+'\n')
     for r in rows:t.write(r[0]+'    '+r[2]+'    '+r[3]+' · '+r[4]+'\n')
     for a in win.screen.areas:
         if a.type=='PROPERTIES':a.spaces.active.context='MODIFIER'

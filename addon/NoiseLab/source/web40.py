@@ -1,4 +1,4 @@
-"""Generate NoiseLab 4.0.1's self-contained offline gallery. Requires Python 3.9+ only.
+"""Generate NoiseLab 4.0.2's self-contained offline gallery. Requires Python 3.9+ only.
 
 Run python source/web40.py after adding the .blend libraries, previews and movies.
 All CSS and JS are embedded, and local resources use paths relative to index.html.
@@ -129,6 +129,7 @@ poster="TimingProof/{stem}.jpg" src="TimingProof/{stem}.mp4"></video>
 
 def records(base):
     groups = [
+        ('4.0.2 · 七套修正', [('QA/EF_402/README.md','复测说明'),('QA/EF_402/E_compare.jpg','五套材质对照'),('QA/EF_402/F_compare.jpg','焦外与扭摆对照'),('QA/EF_402/167_frames.png','167 蜜脾'),('QA/EF_402/170_frames.png','170 流挂'),('QA/EF_402/188_frames.png','188 拉焦'),('QA/EF_402/203_frames.png','203 扭摆')]),
         ('4.0.1 · NPR 对照', [('QA/NPR_401/211_compare.png','211 月盘实渲'),('QA/NPR_401/247_compare.png','247 粉彩实渲'),('QA/NPR_401/211_frames.png','211 动画逐帧'),('QA/NPR_401/247_frames.png','247 动画逐帧'),('QA/NPR_401/211_sweep.png','211 多档测试'),('QA/NPR_401/247_sweep.png','247 多档测试'),('QA/NPR_401/README.md','复测说明')]),
         ('V4.0 新增预设', [('QA/验收记录_40.md', '4.0 验收记录'), ('QA/controls_40.json', '新增预设参数检查'),
                            ('source/catalog.json', '完整预设目录'), ('source/extra_ef.py', '地表、造物与流体配方'),
@@ -404,13 +405,13 @@ def build(base=BASE):
         assert len(families)==8 and npr_count==64 and len(modules)==16
     page = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NoiseLab 4.0.1　/　{total} 套程序化材质与特效</title>
+<title>NoiseLab 4.0.2　/　{total} 套程序化材质与特效</title>
 <style>{CSS}</style></head>
 <body><main id="page-top">
 <header>
 <a class="brand" href="#page-top">
 <svg width="37" height="32" viewBox="0 0 37 32" fill="none" stroke="#d0ff57" stroke-width="3.2" aria-hidden="true"><path d="M1 9 C13 23 23 -5 36 9 M1 16 C13 30 23 2 36 16 M1 23 C13 37 23 9 36 23"/></svg>
-<span>Noise<i>Lab</i></span><small>4.0.1　/　BLENDER</small></a>
+<span>Noise<i>Lab</i></span><small>4.0.2　/　BLENDER</small></a>
 <nav aria-label="预览导航"><a href="#browse">预设库</a><a href="#movies">分类工程与视频</a>
 <a href="#proof">实渲对照</a><a href="#noise" id="noise-link">噪波模块</a><a href="01_Noise.blend">噪波工程 ↗</a>
 <a href="使用说明.md">使用说明</a><a href="#records" id="records-link">验收与源码</a></nav></header>
@@ -437,7 +438,7 @@ def build(base=BASE):
 <p hidden id="empty">没有匹配项，请换用其他条件。<button id="retry">查看全部</button></p>
 <div class="tools"><button hidden id="more">显示更多</button><button hidden id="showAll">一次显示全部结果</button></div></div>
 {module_guide(modules,rows)}{movies(base,families)}{proofs()}{records(base)}
-<footer><span>NoiseLab 4.0.1　/　{len(families)} 个大类　·　{len(categories)} 个小类</span>
+<footer><span>NoiseLab 4.0.2　/　{len(families)} 个大类　·　{len(categories)} 个小类</span>
 <div class="links"><a href="QA/Pause_001.mp4">001 暂停与恢复 ↗</a><a href="#page-top">回到顶部 ↑</a></div></footer>
 </main>
 <dialog id="preview" aria-labelledby="preview-title">
@@ -447,7 +448,7 @@ def build(base=BASE):
 </dialog>
 <script>{SCRIPT}</script></body></html>'''
     (base/'index.html').write_text(page, encoding='utf8')
-    print(f'NoiseLab 4.0.1 · {total} presets · {npr_count} NPR · {native} assets · {page.count("<video ")} videos')
+    print(f'NoiseLab 4.0.2 · {total} presets · {npr_count} NPR · {native} assets · {page.count("<video ")} videos')
 
 
 if __name__=='__main__':

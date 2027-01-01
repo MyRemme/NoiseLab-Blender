@@ -106,6 +106,23 @@ def _load():
     if 'TAU' not in globals():
         import core
         for k in 'TAU node sep vec F hashv smooth atan sat sin cos hyp fract floor maxi mini lerp no sqrt'.split():globals()[k]=getattr(core,k)
+def wax_site(x,y,a):
+    # Nearest site of an exact triangular lattice. Return both a local
+    # coordinate and the unambiguous centre used for the 15 module.
+    _load()
+    root3=1.7320508075688772
+    u=x*3.5/a
+    v=y*3.5/a
+    ax=floor(u)+.5
+    ay=(floor(v/root3)+.5)*root3
+    bx=floor(u+.5)
+    by=floor(v/root3+.5)*root3
+    da=(u-ax)*(u-ax)+(v-ay)*(v-ay)
+    db=(u-bx)*(u-bx)+(v-by)*(v-by)
+    choose=da>db
+    cx=lerp(ax,bx,choose)
+    cy=lerp(ay,by,choose)
+    return u-cx,v-cy,cx,cy
 def recipe(i,x,y,t,a,b,c,mods):
     _load()
     if not 141<=i<=204:raise ValueError(i)
@@ -140,10 +157,13 @@ def recipe(i,x,y,t,a,b,c,mods):
         diamond=dx+dy-(1-.25*a)
         join=mini(_band(maxi(dx,dy)-.5,.024*b),smooth(-.025,.0,-diamond))
         outline=_band(diamond,.025*b)
-        glaze=smooth(-.17,.17,2.38*z-1.18-x*.57-y*.53+.15*B)
+        # Keep the octagon ID away from the diamond, the grout, and their bevels.
+        inset=smooth(.0,.037*b,.5-maxi(dx,dy))*smooth(.0,.042*b,-diamond)
+        bias=(B-.5)*inset
+        glaze=smooth(-.17,.17,2.38*z-1.18-x*.57-y*.53+.15*bias)
         copper=smooth(-.014,.014,diamond)
-        h=.49+.13*glaze+.1*copper-.25*join-.17*outline+.1*B
-        return _shader(.12+.17*A+.10*B+.15*glaze+.39*copper+.12*outline-.24*join,'09192d 19445a 358385 94552a e6a851 f4e6a1',h,.74*copper,.64-.49*glaze)
+        h=.54+.13*glaze+.1*copper-.25*join-.17*outline+.069*bias
+        return _shader(.17+.17*A+.10*bias+.15*glaze+.39*copper+.12*outline-.24*join,'09192d 19445a 358385 94552a e6a851 f4e6a1',h,.74*copper,.64-.49*glaze)
     if i==144:
         u=x+.024*(A-.5);v=y+1.23
         r=hyp(u,v);th=atan(u,v)
@@ -176,9 +196,10 @@ def recipe(i,x,y,t,a,b,c,mods):
         r=(abs(u)**4+abs(v)**4)**.25
         bevel=_band(r-.415,.071)
         centre=_fill(r-.405,.02)
-        lens=.5+.5*sin(9*(u+.6*v)*(1-b*r*r*3)+z*TAU+5*A)
+        # One refractive bias per brick, tapered to zero at its border.
+        lens=.5+.5*sin(9*(u+.6*v)*(1-b*r*r*3)+z*TAU+5*A+.74*(B-.5))
         glint=_band(r-.449,.022)*_wave((u-v)*1.4-z)
-        return _shader(.08+.42*bevel+centre*(.13+.36*lens+.27*B)+.51*glint,'061a2a 0b354c 1c677f 3db5b9 a2e6dd f4fffc',.13+.34*bevel+.46*centre*r+.17*B,.35,.16,.32*glint)
+        return _shader(.08+.42*bevel+centre*(.17+.36*lens+.19*B)+.51*glint,'061a2a 0b354c 1c677f 3db5b9 a2e6dd f4fffc',.13+.34*bevel+centre*(.46*r+.12*B),.35,.16,.32*glint)
     if i==148:
         lane=x*1.42;p=y*6.1/a;v=_cell(p)
         bend=sin(5.2*z+.28*floor(p)+1.36*floor(lane))
@@ -206,12 +227,14 @@ def recipe(i,x,y,t,a,b,c,mods):
     if i==151:
         q=x*5.75
         pin=_rib(q,.242*a)
-        close=.49+.42*sin(TAU*z+.93*floor(q))
+        close=.49+.42*sin(TAU*z+.93*floor(q)+.43*(A-.5))
         gap=.34-.28*close*b
         edge=abs(y)-maxi(.025,gap)
         pad=pin*smooth(-.015,.012,edge)
         rim=_band(edge-.059,.048)*pin
-        return _shader(.038+.13*A+.1*B+pad*(.52+.16*_cell(q))+.25*rim+.08*abs(y),'031c21 113837 126351 96562b ebb841 fff5bf',.15+.57*pad+.12*rim,.8*pad,.34,.14*rim)
+        # Material variation is local to a pair of opposing gold contacts.
+        gold=.53+.16*_cell(q)+.132*(A-.5)+.11*(B-.5)
+        return _shader(.15+pad*gold+.25*rim+.08*abs(y),'031c21 113837 126351 96562b ebb841 fff5bf',.15+.57*pad+.12*rim,.8*pad,.34,.14*rim)
     if i==152:
         r=hyp(x,y);th=atan(y,x)
         blade=th*15/TAU+1.21*r*r*a-.08*B
@@ -326,12 +349,22 @@ def recipe(i,x,y,t,a,b,c,mods):
         outer=_fill(r-(.97-.071*b),.06);body=smooth(-.016,.016,dist)
         return _shader(.07+body*(.28+.35*outer+.14*A+.08*B)+.31*gleam,'170d19 66382a af734b deb382 e9d9b1 fffdea',body*(.59+.15*A)+.24*gleam,0,.48-.3*gleam)
     if i==167:
-        u=x*3.5/a;v=y*3.5/a
-        def wax(dx,dy):return maxi(abs(dx),.5*abs(dx)+.866025*abs(dy))
-        e=mini(wax(_cell(u),_cell(v/1.73205)*1.73205),wax(_cell(u+.5),_cell(v/1.73205+.5)*1.73205))
-        wall=smooth(.5-.074*b,.502,e)
-        honey=smooth(-.18,.19,1.33*z-.21-.74*B-.41*A-.28*y)
-        return _shader(.06+.28*A+.18*B+wall*.44+honey*.39,amber,.16+.63*wall+.43*honey,.05,.66-.51*honey)
+        hx,hy,cx,cy=mods['wax_site'] if 'wax_site' in mods else wax_site(x,y,a)
+        # Distance in the normals of all six sides. The metric is continuous
+        # at each bisector and reaches .5 exactly on every cell boundary.
+        e=maxi(abs(hx),.5*abs(hx)+.8660254037844386*abs(hy))
+        wall=smooth(.5-.089*b,.5-.024*b,e)
+        # Within one chamber the fill level is driven by its own centre ID,
+        # with a concave meniscus rising slightly at the wax wall.
+        level=2.22*z-.71-.78*B-.115*cy*a/3.5
+        d=level-hy+.28*hx*hx+.048*(A-.5)
+        pool=smooth(-.048,.048,d)
+        sheen=_band(d,.051)
+        cavity=.045+.183*A+.078*B
+        wax=.675+.155*A+.116*_band(.5-e,.035*b)
+        tone=lerp(cavity+.393*pool+.231*sheen,wax,wall)
+        h=lerp(.11+.417*pool+.061*sheen,.805+.046*A,wall)
+        return _shader(tone,amber,h,.05,lerp(.63-.455*pool,.54,wall))
     if i==168:
         dx=maxi(0,abs(x)-.53);dy=maxi(0,abs(y)-.52)
         border=hyp(dx,dy)
@@ -348,12 +381,25 @@ def recipe(i,x,y,t,a,b,c,mods):
         return _shader(.12+.27*B+.11*A+.54*milk,'31150c 652810 a45522 dca060 fdeaca fffff5',.37+.15*A+.27*milk,0,.22)
     if i==170:
         q=x*2.32/a
-        front=smooth(-.14,.13,y+2.45*z-1.17-.38*cos(6.28*q)-.14*B)
-        v=y*2.47+.44*front+.25*A*front
-        edge=maxi(abs(_cell(q)),abs(_cell(v)))
+        edge=maxi(abs(_cell(q)),abs(_cell(y*2.47)))
         slab=1-smooth(.46-.108*b,.491,edge)
         spec=_band(edge-.414,.037)
-        return _shader(.12+.24*slab+.2*A+lerp(.34*spec,.28*B,front),'180e0b 3c1914 753120 a35535 dc9671 ffc799',lerp(.19+.56*slab,.43+.19*B,front),0,.49-.36*front)
+        # The mould stays fixed. The lower interface is a single smooth
+        # height function across the entire bar, including the cell seams.
+        phase=.59*B+.19*z
+        meander=.061*sin(TAU*(.38*x+phase))
+        lobe=_wave(q-.5+meander)
+        hang=.125+.33*_wave(.58*x+phase)+.069*sin(TAU*(.205*x+1.23*z))
+        front_y=1.541-2.815*z-hang*lobe**3-.121*(A-.5)
+        signed=y-front_y
+        melt=smooth(-.031,.033,signed)
+        lip=_band(signed-.021,.034)
+        flow=_wave(.86*x+.23*sin(2.9*y+4.12*z)+.54*A+phase)
+        dry=.12+.24*slab+.2*A+.34*spec
+        wet=.347+.213*A+.152*flow+.037*slab
+        tone=lerp(dry,wet,melt)+.221*lip
+        h=lerp(.19+.56*slab,.477+.081*flow+.042*slab,melt)+.102*lip
+        return _shader(tone,'180e0b 3c1914 753120 a35535 dc9671 ffc799',h,0,.49-.36*melt)
     if i==171:
         r=hyp(x,y)
         d=no(x,y,9/a,2)
@@ -470,12 +516,19 @@ def recipe(i,x,y,t,a,b,c,mods):
         return _shader(.03+.18*A+.084*B+.55*wall+.22*img+.56*line+.74*dots,'0d0b1b 151931 364d75 bd7045 f6bf46 fffbc0',.16+.34*wall+.2*img,.31,.27,1.34*line+1.9*dots)
     if i==188:
         q=x*2.83;v=y*2.83
-        depth=_rand(q,v)
-        size=.056+.39*a*sat(abs(depth-_wave(z))*1.84/b)
-        r=hyp(_cell(q)+.21*(A-.5),_cell(v)+.22*(B-.5))
-        shape=.58*_fill(r-size,.049)+.45*_band(r-size,.052)
-        return _shader(.038+.19*B+.61*shape+.13*A,'09051d 211143 653675 d65e91 f4a475 ffeed4',.12+.46*shape,0,.26,.93*shape)
-
+        j=floor(q);k=floor(v)
+        # One centre and depth per emitter. Even at a=2 the radius, soft
+        # halo and jitter together occupy less than 0.5 of a lattice cell.
+        depth=.08+.84*(.76*_rand(q,v)+.24*B)
+        size=.034+(.30*1.58*a/(.58+a))*smooth(0,.47*b,abs(depth-_wave(z)))
+        cx=.035*sin(j*5.37+k*1.76);cy=.035*sin(k*4.13-j*2.37)
+        r=hyp(_cell(q)-cx,_cell(v)-cy)
+        blur=.021+.061*size
+        focus=1-smooth(.04,.109,size)
+        ring=_band(r-size,blur)
+        core=_fill(r-size,blur)
+        shape=(.46+.47*focus)*core+(.51-.33*focus)*ring
+        return _shader(.037+.106*A+.84*shape,'09051d 211143 653675 d65e91 f4a475 ffeed4',.12+.46*shape,0,.26,1.18*shape)
     if i==189:
         d=.25*a+.41*z
         plate=_band(abs(y)-d,.058)
@@ -586,13 +639,26 @@ def recipe(i,x,y,t,a,b,c,mods):
         return _shader(.07+.11*A+.12*B+.53*dish+smooth(.0,.03,face)*(.23*incoming+.53*reflected+.68*hot),'040c27 142253 4648b3 4cacc5 b3ebbb ffffc0',.15+.61*dish+.19*incoming+.22*reflected,.23,.35,1.34*hot)
     if i==203:
         q=6.43*x
-        u=_cell(q)/6.43
-        length=1.11+.047*floor(q)*a
-        angle=TAU*z*(1.97+.09*floor(q)*a)
-        shift=.056*b*sin(angle)
-        line=_band(u-shift*(.8-y)/length,.0055)*_fill(abs(y-.8+.5*length)-.5*length,.028)
-        bob=_disk(u-shift,y-.8+length,.045)
-        return _shader(.07+.14*A+.13*B+.48*line+.69*bob,'051323 193444 2f6996 58c9db f3ad4a fff1b4',.15+.28*line+.59*bob,.62,.24,.47*bob)
+        pivot=floor(q)
+        # The support of a moving disk crosses the original cell boundary.
+        # Include both neighbours for all offsets and for the full wire.
+        amplitude=.075*b/(.34+b)
+        def pendulum(j):
+            u=x-(j+.5)/6.43
+            length=maxi(.29,1.11+.047*j*a)
+            angle=TAU*z*(1.97+.09*j*a)
+            shift=amplitude*sin(angle)
+            t=sat((.8-y)/length)
+            dist=hyp(u-shift*t,y-.8+length*t)
+            wire=_band(dist,.0065)
+            weight=_disk(u-shift,y-.8+length,.045)
+            return wire,weight
+        line,bob=pendulum(pivot)
+        for delta in (-1,1):
+            strand,weight=pendulum(pivot+delta)
+            line=maxi(line,strand);bob=maxi(bob,weight)
+        wire=line*(1-bob)
+        return _shader(.056+.107*A+.047*B+.55*wire+.78*bob,'051323 193444 2f6996 58c9db f3ad4a fff1b4',.15+.28*wire+.59*bob,.62,.24,.47*bob+.14*wire)
     if i==204:
         d=.293*a
         prong=_band(abs(x)-d,.054)*_fill(abs(y+.29)-.66,.022)

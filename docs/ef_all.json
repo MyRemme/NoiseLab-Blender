@@ -1,0 +1,3261 @@
+{
+ "blender": "5.2.2 LTS",
+ "target": "all",
+ "files": {
+  "blender_assets.cats.txt": "5b472fe987e16e8ccd9b05716d0f6459cfbbf2b7cf9b02753ee9627000cdaaa6",
+  "NoiseLab_268.blend": "46df94e61087674c2520181e9cce3ced845ae55eb7d563a50eb34bb2caff5dfd"
+ },
+ "scope": "Native evaluated meshes on all E/F panels, object coordinates, modifier socket order, types, identifiers, limits and values, names, asset IDs and catalog paths, thumbnail presence. No material appearance comparison.",
+ "values": "Exactly equal floats required across versions for 57 non-targets, and across split and combined for all 64. Intended edit IDs 143, 147, 151, 167, 170, 188 and 203 may differ only between versions.",
+ "cases": [
+  [
+   "auto_1",
+   1,
+   null,
+   null
+  ],
+  [
+   "auto_22",
+   22,
+   null,
+   null
+  ],
+  [
+   "auto_31",
+   31,
+   null,
+   null
+  ],
+  [
+   "auto_37",
+   37,
+   null,
+   null
+  ],
+  [
+   "auto_61",
+   61,
+   null,
+   null
+  ],
+  [
+   "auto_83",
+   83,
+   null,
+   null
+  ],
+  [
+   "auto_98",
+   98,
+   null,
+   null
+  ],
+  [
+   "auto_120",
+   120,
+   null,
+   null
+  ],
+  [
+   "duration_240",
+   61,
+   "时长（帧）",
+   240.0
+  ],
+  [
+   "manual_25",
+   83,
+   "手动进度",
+   0.25
+  ],
+  [
+   "hold_a",
+   19,
+   "手动进度",
+   0.5
+  ],
+  [
+   "hold_b",
+   119,
+   "手动进度",
+   0.5
+  ],
+  [
+   "种子=2.37@37",
+   37,
+   "种子",
+   2.37
+  ],
+  [
+   "种子=2.37@61",
+   61,
+   "种子",
+   2.37
+  ],
+  [
+   "种子=2.37@83",
+   83,
+   "种子",
+   2.37
+  ],
+  [
+   "尺度=0.73@37",
+   37,
+   "尺度",
+   0.73
+  ],
+  [
+   "尺度=0.73@61",
+   61,
+   "尺度",
+   0.73
+  ],
+  [
+   "尺度=0.73@83",
+   83,
+   "尺度",
+   0.73
+  ],
+  [
+   "0=0.5@37",
+   37,
+   0,
+   0.5
+  ],
+  [
+   "0=0.5@61",
+   61,
+   0,
+   0.5
+  ],
+  [
+   "0=0.5@83",
+   83,
+   0,
+   0.5
+  ],
+  [
+   "0=1.5@37",
+   37,
+   0,
+   1.5
+  ],
+  [
+   "0=1.5@61",
+   61,
+   0,
+   1.5
+  ],
+  [
+   "0=1.5@83",
+   83,
+   0,
+   1.5
+  ],
+  [
+   "1=0.5@37",
+   37,
+   1,
+   0.5
+  ],
+  [
+   "1=0.5@61",
+   61,
+   1,
+   0.5
+  ],
+  [
+   "1=0.5@83",
+   83,
+   1,
+   0.5
+  ],
+  [
+   "1=1.5@37",
+   37,
+   1,
+   1.5
+  ],
+  [
+   "1=1.5@61",
+   61,
+   1,
+   1.5
+  ],
+  [
+   "1=1.5@83",
+   83,
+   1,
+   1.5
+  ],
+  [
+   "2=0.5@37",
+   37,
+   2,
+   0.5
+  ],
+  [
+   "2=0.5@61",
+   61,
+   2,
+   0.5
+  ],
+  [
+   "2=0.5@83",
+   83,
+   2,
+   0.5
+  ],
+  [
+   "2=1.5@37",
+   37,
+   2,
+   1.5
+  ],
+  [
+   "2=1.5@61",
+   61,
+   2,
+   1.5
+  ],
+  [
+   "2=1.5@83",
+   83,
+   2,
+   1.5
+  ]
+ ],
+ "panels": {
+  "141": {
+   "name": "141  清水砖墙 · 返碱爬升",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "d92a2b378023ec36875b57b8e80c137bc6d36afee1420d7298b54ce8f5a225d3",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.8063970804214478,
+    "尺度=0.73": 0.7935773134231567,
+    "0=0.5": 0.6457805633544922,
+    "0=1.5": 0.6408295631408691,
+    "1=0.5": 0.6457805633544922,
+    "1=1.5": 0.5861974954605103,
+    "2=0.5": 0.6958761811256409,
+    "2=1.5": 0.6860485076904297
+   }
+  },
+  "142": {
+   "name": "142  鱼鳞瓦 · 雨线滑落",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "3c005684eb311b61ed488845d4d100232691feb31bb0dc85437310255333a7b6",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.3950449824333191,
+    "尺度=0.73": 0.6486301422119141,
+    "0=0.5": 0.6005725860595703,
+    "0=1.5": 0.5997413992881775,
+    "1=0.5": 0.5746079683303833,
+    "1=1.5": 0.5654596090316772,
+    "2=0.5": 0.5298405885696411,
+    "2=1.5": 0.5298410058021545
+   }
+  },
+  "143": {
+   "name": "143  八角地砖 · 铜角补釉",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "61722a3f5282f37b202bd2c5938d9a82e648c41a100f4bff06e34715cd291440",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.21713435649871826,
+     "xyz_peak": 0.016818221658468246,
+     "field_mean": 0.03585134819149971,
+     "xyz_mean": 0.0006865357863716781,
+     "unequal_cases": [
+      "auto_1",
+      "auto_22",
+      "auto_31",
+      "auto_37",
+      "auto_61",
+      "auto_83",
+      "auto_98",
+      "auto_120",
+      "duration_240",
+      "manual_25",
+      "hold_a",
+      "hold_b",
+      "种子=2.37@37",
+      "种子=2.37@61",
+      "种子=2.37@83",
+      "尺度=0.73@37",
+      "尺度=0.73@61",
+      "尺度=0.73@83",
+      "0=0.5@37",
+      "0=0.5@61",
+      "0=0.5@83",
+      "0=1.5@37",
+      "0=1.5@61",
+      "0=1.5@83",
+      "1=0.5@37",
+      "1=0.5@61",
+      "1=0.5@83",
+      "1=1.5@37",
+      "1=1.5@61",
+      "1=1.5@83",
+      "2=0.5@37",
+      "2=0.5@61",
+      "2=0.5@83",
+      "2=1.5@37",
+      "2=1.5@61",
+      "2=1.5@83"
+     ],
+     "metadata_differences": [],
+     "exact": false
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.31828582286834717,
+    "尺度=0.73": 0.8059091567993164,
+    "0=0.5": 0.6500052213668823,
+    "0=1.5": 0.655663788318634,
+    "1=0.5": 0.28233620524406433,
+    "1=1.5": 0.017203345894813538,
+    "2=0.5": 0.15000003576278687,
+    "2=1.5": 0.15000003576278687
+   }
+  },
+  "144": {
+   "name": "144  扇铺石路 · 缝隙渗水",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "450c09a17715dd5b5cbffbe85f4ed6f798565268e422a809ef72500794d56833",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.23832446336746216,
+    "尺度=0.73": 0.6532740592956543,
+    "0=0.5": 0.6567142009735107,
+    "0=1.5": 0.6324479579925537,
+    "1=0.5": 0.5956151485443115,
+    "1=1.5": 0.6083443760871887,
+    "2=0.5": 0.1899999976158142,
+    "2=1.5": 0.1899999976158142
+   }
+  },
+  "145": {
+   "name": "145  模板混凝土 · 拆模显孔",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "43490692ad4162d53549e3e60e54e3674cbb52077df0dca319a5f31cfa57fa4f",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.26493340730667114,
+    "尺度=0.73": 0.536857008934021,
+    "0=0.5": 0.7699999809265137,
+    "0=1.5": 0.7699999809265137,
+    "1=0.5": 0.031096339225769043,
+    "1=1.5": 0.031096279621124268,
+    "2=0.5": 0.4441395103931427,
+    "2=1.5": 0.47177717089653015
+   }
+  },
+  "146": {
+   "name": "146  水磨石 · 逐片抛亮",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "355616243d371f9649577dfd85cf688b70d925a2c4d5f8d47f796a1e6de89e66",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.6057262420654297,
+    "尺度=0.73": 0.8350864052772522,
+    "0=0.5": 0.7700916528701782,
+    "0=1.5": 0.773048996925354,
+    "1=0.5": 0.04500007629394531,
+    "1=1.5": 0.04500007629394531,
+    "2=0.5": 0.3100000321865082,
+    "2=1.5": 0.3100000321865082
+   }
+  },
+  "147": {
+   "name": "147  空心玻璃砖 · 折光漂移",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "9cba202463d9abdb8c5374bdef330b0ec3e4f11b871fdd8b47a4884576e2f8a2",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.29165321588516235,
+     "xyz_peak": 0.01772577129304409,
+     "field_mean": 0.05123511701822281,
+     "xyz_mean": 0.0010432034032419324,
+     "unequal_cases": [
+      "auto_1",
+      "auto_22",
+      "auto_31",
+      "auto_37",
+      "auto_61",
+      "auto_83",
+      "auto_98",
+      "auto_120",
+      "duration_240",
+      "manual_25",
+      "hold_a",
+      "hold_b",
+      "种子=2.37@37",
+      "种子=2.37@61",
+      "种子=2.37@83",
+      "尺度=0.73@37",
+      "尺度=0.73@61",
+      "尺度=0.73@83",
+      "0=0.5@37",
+      "0=0.5@61",
+      "0=0.5@83",
+      "0=1.5@37",
+      "0=1.5@61",
+      "0=1.5@83",
+      "1=0.5@37",
+      "1=0.5@61",
+      "1=0.5@83",
+      "1=1.5@37",
+      "1=1.5@61",
+      "1=1.5@83",
+      "2=0.5@37",
+      "2=0.5@61",
+      "2=0.5@83",
+      "2=1.5@37",
+      "2=1.5@61",
+      "2=1.5@83"
+     ],
+     "metadata_differences": [],
+     "exact": false
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.41892099380493164,
+    "尺度=0.73": 0.9200000166893005,
+    "0=0.5": 0.9200000166893005,
+    "0=1.5": 0.9200000166893005,
+    "1=0.5": 0.17490065097808838,
+    "1=1.5": 0.17582929134368896,
+    "2=0.5": 0.26331499218940735,
+    "2=1.5": 0.36357223987579346
+   }
+  },
+  "148": {
+   "name": "148  百叶幕墙 · 排片翻转",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "731dca8aeb671ad5afe32c811a88ca0384c96ccfa471b6aeefea9d25d14313fe",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.11560449004173279,
+    "尺度=0.73": 0.9300000071525574,
+    "0=0.5": 0.9300000071525574,
+    "0=1.5": 0.9300000071525574,
+    "1=0.5": 0.7883780002593994,
+    "1=1.5": 0.783768355846405,
+    "2=0.5": 0.9300000071525574,
+    "2=1.5": 0.9300000071525574
+   }
+  },
+  "149": {
+   "name": "149  齿形同步带 · 齿槽行进",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "429d1c1d05e14f48fd21c5c524f302d9f52e4c5549fb83e891acf199cd49e3c0",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.0911259651184082,
+    "尺度=0.73": 0.5240826606750488,
+    "0=0.5": 0.41492006182670593,
+    "0=1.5": 0.4152612090110779,
+    "1=0.5": 0.41495251655578613,
+    "1=1.5": 0.43990063667297363,
+    "2=0.5": 0.4047098755836487,
+    "2=1.5": 0.41495251655578613
+   }
+  },
+  "150": {
+   "name": "150  研磨滚珠轴承 · 保持架公转",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "0de759c20074337d518c5dcda46b182ce79ae0243029368b8ebc445b93df7e44",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.23751220107078552,
+    "尺度=0.73": 0.9237424731254578,
+    "0=0.5": 0.9070829749107361,
+    "0=1.5": 0.7603968977928162,
+    "1=0.5": 0.5065069198608398,
+    "1=1.5": 0.39406225085258484,
+    "2=0.5": 0.9202057719230652,
+    "2=1.5": 0.9292213916778564
+   }
+  },
+  "151": {
+   "name": "151  电子连接器 · 触点依次闭合",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "828e5905ef861c61071a432af4dbfbf0d23b53d985e1b97d99c3605c72d27e33",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.2091161161661148,
+     "xyz_peak": 0.019667034968733788,
+     "field_mean": 0.031179673969745636,
+     "xyz_mean": 0.0002548489428590983,
+     "unequal_cases": [
+      "auto_1",
+      "auto_22",
+      "auto_31",
+      "auto_37",
+      "auto_61",
+      "auto_83",
+      "auto_98",
+      "auto_120",
+      "duration_240",
+      "manual_25",
+      "hold_a",
+      "hold_b",
+      "种子=2.37@37",
+      "种子=2.37@61",
+      "种子=2.37@83",
+      "尺度=0.73@37",
+      "尺度=0.73@61",
+      "尺度=0.73@83",
+      "0=0.5@37",
+      "0=0.5@61",
+      "0=0.5@83",
+      "0=1.5@37",
+      "0=1.5@61",
+      "0=1.5@83",
+      "1=0.5@37",
+      "1=0.5@61",
+      "1=0.5@83",
+      "1=1.5@37",
+      "1=1.5@61",
+      "1=1.5@83",
+      "2=0.5@37",
+      "2=0.5@61",
+      "2=0.5@83",
+      "2=1.5@37",
+      "2=1.5@61",
+      "2=1.5@83"
+     ],
+     "metadata_differences": [],
+     "exact": false
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.14195704460144043,
+    "尺度=0.73": 0.8333160877227783,
+    "0=0.5": 0.7499313354492188,
+    "0=1.5": 0.6411842107772827,
+    "1=0.5": 0.8279160857200623,
+    "1=1.5": 0.827916145324707,
+    "2=0.5": 0.8279160857200623,
+    "2=1.5": 0.8279160857200623
+   }
+  },
+  "152": {
+   "name": "152  涡轮导叶 · 燃气吹扫",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "6132fd9ac1e32b2078a281df56588f3c5b5b16fa93967d9932cb6c934e3f5daf",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.5978583693504333,
+    "尺度=0.73": 0.7842028141021729,
+    "0=0.5": 0.7272826433181763,
+    "0=1.5": 0.7530161738395691,
+    "1=0.5": 0.6269469261169434,
+    "1=1.5": 0.6805662512779236,
+    "2=0.5": 0.7066014409065247,
+    "2=1.5": 0.7066440582275391
+   }
+  },
+  "153": {
+   "name": "153  防滑花纹钢板 · 压花接力",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "d776cd0d516e9d3670abe0bdc07b01607df09d97c1c81bf189d8ea1426ce66c9",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.126004159450531,
+    "尺度=0.73": 0.55685955286026,
+    "0=0.5": 0.28351426124572754,
+    "0=1.5": 0.20858371257781982,
+    "1=0.5": 0.2663317918777466,
+    "1=1.5": 0.2563314437866211,
+    "2=0.5": 0.6652951836585999,
+    "2=1.5": 0.6586286425590515
+   }
+  },
+  "154": {
+   "name": "154  冲压散热鳍片 · 热端传导",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "963221972a69e53be2e6119bae27b7b655ef3e6aabe9e2d82942d220ab33e0af",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.26698678731918335,
+    "尺度=0.73": 0.893049418926239,
+    "0=0.5": 0.8794112205505371,
+    "0=1.5": 0.8794112205505371,
+    "1=0.5": 0.873786211013794,
+    "1=1.5": 0.4970199167728424,
+    "2=0.5": 0.4677843451499939,
+    "2=1.5": 0.46774521470069885
+   }
+  },
+  "155": {
+   "name": "155  工业拉链 · 链牙咬合",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "f3dc98d57682103e3dabcff5c846714b5d0c3abec582fae8c7882a0db6691d38",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.161754310131073,
+    "尺度=0.73": 0.8873235583305359,
+    "0=0.5": 0.5099999904632568,
+    "0=1.5": 0.4867337942123413,
+    "1=0.5": 0.5099999904632568,
+    "1=1.5": 0.5099999904632568,
+    "2=0.5": 0.8834750652313232,
+    "2=1.5": 0.8834750652313232
+   }
+  },
+  "156": {
+   "name": "156  滚花旋钮 · 握纹光移",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "964dc7d3f3f8b225952e2277caa5d3ce67e81e5434e32e7f1040326d72b753c9",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.2935841679573059,
+    "尺度=0.73": 0.6944130659103394,
+    "0=0.5": 0.5477259755134583,
+    "0=1.5": 0.5479613542556763,
+    "1=0.5": 0.10305705666542053,
+    "1=1.5": 0.0859220027923584,
+    "2=0.5": 0.6426428556442261,
+    "2=1.5": 0.6530117988586426
+   }
+  },
+  "157": {
+   "name": "157  橡木端面 · 干缩开裂",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "9fd88603f83126323d583838d46644c53aaf47d42e1b29c5d140bd0fdd6fa224",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.5908147096633911,
+    "尺度=0.73": 0.6619123220443726,
+    "0=0.5": 0.2600000202655792,
+    "0=1.5": 0.2600000202655792,
+    "1=0.5": 0.6261042356491089,
+    "1=1.5": 0.4937518835067749,
+    "2=0.5": 0.6211727261543274,
+    "2=1.5": 0.5882524847984314
+   }
+  },
+  "158": {
+   "name": "158  拼花木地板 · 上蜡扫过",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "d3f93e4b968da555f2a71122256352103d5e0ef9936addf64551467bb34cb24b",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.24642789363861084,
+    "尺度=0.73": 0.749726414680481,
+    "0=0.5": 0.7604219913482666,
+    "0=1.5": 0.7604219913482666,
+    "1=0.5": 0.047500014305114746,
+    "1=1.5": 0.047500014305114746,
+    "2=0.5": 0.12000003457069397,
+    "2=1.5": 0.12000003457069397
+   }
+  },
+  "159": {
+   "name": "159  竹管截面 · 管腔注液",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "aafb70d8c592f1a90d56d3f6dc66135d603b02186276c57c2fc4fdb09cd05dc3",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.23487436771392822,
+    "尺度=0.73": 0.8995282649993896,
+    "0=0.5": 0.7800000309944153,
+    "0=1.5": 0.7800000309944153,
+    "1=0.5": 0.562230110168457,
+    "1=1.5": 0.4456956386566162,
+    "2=0.5": 0.5299999713897705,
+    "2=1.5": 0.5299999713897705
+   }
+  },
+  "160": {
+   "name": "160  木工燕尾榫 · 榫头入槽",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "6a2b1908f1f36857c39001e52544b1b609967d83fdff6dfe0a875364c194fb4f",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.246005579829216,
+    "尺度=0.73": 0.7688814997673035,
+    "0=0.5": 0.7906258702278137,
+    "0=1.5": 0.7666165828704834,
+    "1=0.5": 0.616764485836029,
+    "1=1.5": 0.572117030620575,
+    "2=0.5": 0.5253185629844666,
+    "2=1.5": 0.5400000214576721
+   }
+  },
+  "161": {
+   "name": "161  山坡梯田 · 逐级蓄水",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "fa8c2626430e05f92bae6135d2aab26ba2f2ca567a406ce8179ce54469c10372",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.4725292921066284,
+    "尺度=0.73": 0.5015223026275635,
+    "0=0.5": 0.4939965605735779,
+    "0=1.5": 0.49222153425216675,
+    "1=0.5": 0.26482418179512024,
+    "1=1.5": 0.20304787158966064,
+    "2=0.5": 0.4935828447341919,
+    "2=1.5": 0.4939965605735779
+   }
+  },
+  "162": {
+   "name": "162  茶园垄行 · 修剪推进",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "ef94e3c827dae1205b7c79b37f9a2257439e844ed7d8190e795bb1e2f906b049",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.3769357204437256,
+    "尺度=0.73": 0.6012023687362671,
+    "0=0.5": 0.5744235515594482,
+    "0=1.5": 0.6074166893959045,
+    "1=0.5": 0.5532481074333191,
+    "1=1.5": 0.43268316984176636,
+    "2=0.5": 0.2111991047859192,
+    "2=1.5": 0.19281631708145142
+   }
+  },
+  "163": {
+   "name": "163  向日葵花盘 · 螺列成熟",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "7b60d3b3507ef8f1d5ee16f7d62098df1c84712d2b21043928133e9179283c12",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.36467647552490234,
+    "尺度=0.73": 0.7707380056381226,
+    "0=0.5": 0.4424999952316284,
+    "0=1.5": 0.4576006531715393,
+    "1=0.5": 0.36000004410743713,
+    "1=1.5": 0.36000004410743713,
+    "2=0.5": 0.6700000762939453,
+    "2=1.5": 0.636528730392456
+   }
+  },
+  "164": {
+   "name": "164  麦田轮迹 · 双轮压痕",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "951ad29cb4a4d62bf3fb646a50c2d019d99458e1656a43e3be0b12bde336cd69",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.4120675027370453,
+    "尺度=0.73": 0.640587568283081,
+    "0=0.5": 0.41999998688697815,
+    "0=1.5": 0.41999998688697815,
+    "1=0.5": 0.41852396726608276,
+    "1=1.5": 0.3245692849159241,
+    "2=0.5": 0.41999998688697815,
+    "2=1.5": 0.41999998688697815
+   }
+  },
+  "165": {
+   "name": "165  猕猴桃切片 · 果心透亮",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "f0ad8f6da4a23902f3be01c2b064877a5209a83eb1147707372ae047204bcc4a",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.3364335894584656,
+    "尺度=0.73": 0.8888421654701233,
+    "0=0.5": 0.45717740058898926,
+    "0=1.5": 0.4586620330810547,
+    "1=0.5": 0.6600000262260437,
+    "1=1.5": 0.6600000262260437,
+    "2=0.5": 0.09936746954917908,
+    "2=1.5": 0.09936228394508362
+   }
+  },
+  "166": {
+   "name": "166  莲藕切片 · 孔壁挂汁",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "2fc40316ba5e19cf30d7f933edbda5a13287cc0bd82374643baa38e9d376b53a",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.42017921805381775,
+    "尺度=0.73": 0.9300000071525574,
+    "0=0.5": 0.9300000071525574,
+    "0=1.5": 0.9300000071525574,
+    "1=0.5": 0.14920175075531006,
+    "1=1.5": 0.15048271417617798,
+    "2=0.5": 0.27785277366638184,
+    "2=1.5": 0.27775490283966064
+   }
+  },
+  "167": {
+   "name": "167  蜂巢蜜脾 · 蜜面回填",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "9ce0091883a666b684d1d81473223c8b4ba1fabc1d2b888334f723e463290014",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.5164291858673096,
+     "xyz_peak": 0.04241328686475754,
+     "field_mean": 0.1408820003271103,
+     "xyz_mean": 0.0035300888121128082,
+     "unequal_cases": [
+      "auto_1",
+      "auto_22",
+      "auto_31",
+      "auto_37",
+      "auto_61",
+      "auto_83",
+      "auto_98",
+      "auto_120",
+      "duration_240",
+      "manual_25",
+      "hold_a",
+      "hold_b",
+      "种子=2.37@37",
+      "种子=2.37@61",
+      "种子=2.37@83",
+      "尺度=0.73@37",
+      "尺度=0.73@61",
+      "尺度=0.73@83",
+      "0=0.5@37",
+      "0=0.5@61",
+      "0=0.5@83",
+      "0=1.5@37",
+      "0=1.5@61",
+      "0=1.5@83",
+      "1=0.5@37",
+      "1=0.5@61",
+      "1=0.5@83",
+      "1=1.5@37",
+      "1=1.5@61",
+      "1=1.5@83",
+      "2=0.5@37",
+      "2=0.5@61",
+      "2=0.5@83",
+      "2=1.5@37",
+      "2=1.5@61",
+      "2=1.5@83"
+     ],
+     "metadata_differences": [],
+     "exact": false
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.5828784704208374,
+    "尺度=0.73": 0.7467948198318481,
+    "0=0.5": 0.7366557121276855,
+    "0=1.5": 0.732883632183075,
+    "1=0.5": 0.48549145460128784,
+    "1=1.5": 0.3244539201259613,
+    "2=0.5": 0.5699676871299744,
+    "2=1.5": 0.5698157548904419
+   }
+  },
+  "168": {
+   "name": "168  吐司切面 · 烘烤焦化",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "80dd4822bd84b8c48283bf393d586f376aa49eaa24d23e7c32f52724ed9d9a97",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.5695168972015381,
+    "尺度=0.73": 0.9100000262260437,
+    "0=0.5": 0.17000003159046173,
+    "0=1.5": 0.17000001668930054,
+    "1=0.5": 0.14696800708770752,
+    "1=1.5": 0.09868122637271881,
+    "2=0.5": 0.40478914976119995,
+    "2=1.5": 0.40480542182922363
+   }
+  },
+  "169": {
+   "name": "169  咖啡拉花 · 叶羽收尖",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "56f67489e1179ab7cec13d84ae05ec05d808c35e6f640e6d2b294ab2cd4dc9ae",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.37102794647216797,
+    "尺度=0.73": 0.5881062746047974,
+    "0=0.5": 0.5400000810623169,
+    "0=1.5": 0.5400000810623169,
+    "1=0.5": 0.5400000810623169,
+    "1=1.5": 0.5400000810623169,
+    "2=0.5": 0.5400000810623169,
+    "2=1.5": 0.5400000810623169
+   }
+  },
+  "170": {
+   "name": "170  巧克力排块 · 融角流挂",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "c865a30a76ba3b350280a4b9f9e260b5f2cb8edf2ebb6b86b2e217a277887c41",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.634408175945282,
+     "xyz_peak": 0.04739958420395851,
+     "field_mean": 0.06708405911922455,
+     "xyz_mean": 0.001310068997554481,
+     "unequal_cases": [
+      "auto_1",
+      "auto_22",
+      "auto_31",
+      "auto_37",
+      "auto_61",
+      "auto_83",
+      "auto_98",
+      "auto_120",
+      "duration_240",
+      "manual_25",
+      "hold_a",
+      "hold_b",
+      "种子=2.37@37",
+      "种子=2.37@61",
+      "种子=2.37@83",
+      "尺度=0.73@37",
+      "尺度=0.73@61",
+      "尺度=0.73@83",
+      "0=0.5@37",
+      "0=0.5@61",
+      "0=0.5@83",
+      "0=1.5@37",
+      "0=1.5@61",
+      "0=1.5@83",
+      "1=0.5@37",
+      "1=0.5@61",
+      "1=0.5@83",
+      "1=1.5@37",
+      "1=1.5@61",
+      "1=1.5@83",
+      "2=0.5@37",
+      "2=0.5@61",
+      "2=0.5@83",
+      "2=1.5@37",
+      "2=1.5@61",
+      "2=1.5@83"
+     ],
+     "metadata_differences": [],
+     "exact": false
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.4413900375366211,
+    "尺度=0.73": 0.6632906198501587,
+    "0=0.5": 0.587323784828186,
+    "0=1.5": 0.6093303561210632,
+    "1=0.5": 0.09854114055633545,
+    "1=1.5": 0.06817829608917236,
+    "2=0.5": 0.5791885852813721,
+    "2=1.5": 0.572913646697998
+   }
+  },
+  "171": {
+   "name": "171  焦糖布丁 · 糖壳焦斑",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "93dbcaf73f025e83d44f3f94ae1932d5eef122e3e89dbce9ac37efff613dafdb",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.17576640844345093,
+    "尺度=0.73": 0.9234824180603027,
+    "0=0.5": 0.6371025443077087,
+    "0=1.5": 0.6497976779937744,
+    "1=0.5": 0.34317880868911743,
+    "1=1.5": 0.35791444778442383,
+    "2=0.5": 0.37950003147125244,
+    "2=1.5": 0.37950003147125244
+   }
+  },
+  "172": {
+   "name": "172  糖霜曲奇 · 糖粉落覆",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "314b4db072bea65fd0ecf569bbcdb04de47893e912e4ae4273bdde19e14f3e23",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.5143077373504639,
+    "尺度=0.73": 0.9599999785423279,
+    "0=0.5": 0.791387677192688,
+    "0=1.5": 0.4837886393070221,
+    "1=0.5": 0.21838432550430298,
+    "1=1.5": 0.40307074785232544,
+    "2=0.5": 0.3800000548362732,
+    "2=1.5": 0.3800000548362732
+   }
+  },
+  "173": {
+   "name": "173  双体船迹 · 尾流张开",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "6199ba145e3a5c5e0909e4c3fd254498346983accc69161b18278f29edb4f293",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.4703737497329712,
+    "尺度=0.73": 0.8357875943183899,
+    "0=0.5": 0.8183795809745789,
+    "0=1.5": 0.7807692289352417,
+    "1=0.5": 0.48000001907348633,
+    "1=1.5": 0.48000001907348633,
+    "2=0.5": 0.7808480858802795,
+    "2=1.5": 0.7663215398788452
+   }
+  },
+  "174": {
+   "name": "174  潮池岩岸 · 潮线退落",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "3f2615ba6bfd4438a228e5eb6ae38cd935ce4953814b2464e66c4928ac129ea5",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.6997555494308472,
+    "尺度=0.73": 0.7250860929489136,
+    "0=0.5": 0.6177091598510742,
+    "0=1.5": 0.6171039342880249,
+    "1=0.5": 0.46833720803260803,
+    "1=1.5": 0.36320167779922485,
+    "2=0.5": 0.7903717160224915,
+    "2=1.5": 0.7903717160224915
+   }
+  },
+  "175": {
+   "name": "175  水下砂脊 · 回流改脊",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "a01b26ef9989aecc06ef3614541e22af666aaaa9a5fe8c0316293053eaef17c6",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.34269818663597107,
+    "尺度=0.73": 0.5728258490562439,
+    "0=0.5": 0.2834782302379608,
+    "0=1.5": 0.3779903054237366,
+    "1=0.5": 0.3635587990283966,
+    "1=1.5": 0.373505562543869,
+    "2=0.5": 0.37818315625190735,
+    "2=1.5": 0.375755250453949
+   }
+  },
+  "176": {
+   "name": "176  浅滩沙洲 · 分汊绕流",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "41c8d3133adb8081368e745922f7987b2d537c30d64e2ef411bb2d1a9a504213",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.40326565504074097,
+    "尺度=0.73": 0.5737472772598267,
+    "0=0.5": 0.5612883567810059,
+    "0=1.5": 0.5418716669082642,
+    "1=0.5": 0.2900000214576721,
+    "1=1.5": 0.2900000214576721,
+    "2=0.5": 0.2900000214576721,
+    "2=1.5": 0.2900000214576721
+   }
+  },
+  "177": {
+   "name": "177  岸壁反射波 · 波峰碰壁",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "888598a046f70105f039182f2b2787adadb51c5bac24f61c048718d9487fd9c7",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.273735910654068,
+    "尺度=0.73": 0.7711006999015808,
+    "0=0.5": 0.7668197751045227,
+    "0=1.5": 0.7641476988792419,
+    "1=0.5": 0.7598388195037842,
+    "1=1.5": 0.7628649473190308,
+    "2=0.5": 0.7572904825210571,
+    "2=1.5": 0.7584313154220581
+   }
+  },
+  "178": {
+   "name": "178  水底排气孔 · 翻砂涌泉",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "9bf703135a36740bd113122015e1d3ad9eb67a5890efef68362e3f791cb813cc",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.4680689573287964,
+    "尺度=0.73": 0.7024358510971069,
+    "0=0.5": 0.35992151498794556,
+    "0=1.5": 0.35998910665512085,
+    "1=0.5": 0.3200000524520874,
+    "1=1.5": 0.3200000524520874,
+    "2=0.5": 0.2399999499320984,
+    "2=1.5": 0.2399998903274536
+   }
+  },
+  "179": {
+   "name": "179  冰下盐水 · 卤柱下沉",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "a33f4a1f54eb8deec7ec26d8c6c7fa70d78aeaac1b7892a6274301d3c1beb9a9",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.5159574151039124,
+    "尺度=0.73": 0.7787108421325684,
+    "0=0.5": 0.7558355331420898,
+    "0=1.5": 0.7179131507873535,
+    "1=0.5": 0.4700000286102295,
+    "1=1.5": 0.508603036403656,
+    "2=0.5": 0.7857105731964111,
+    "2=1.5": 0.7831459045410156
+   }
+  },
+  "180": {
+   "name": "180  海面碎金 · 日光闪径",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "2355c0c8de08a6787b977b508dad84890d173b7adabf31042cc577d5d3359bea",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.3557949662208557,
+    "尺度=0.73": 0.6715346574783325,
+    "0=0.5": 0.46834203600883484,
+    "0=1.5": 0.32846570014953613,
+    "1=0.5": 0.6180309653282166,
+    "1=1.5": 0.6041799783706665,
+    "2=0.5": 0.622484564781189,
+    "2=1.5": 0.6245249509811401
+   }
+  },
+  "181": {
+   "name": "181  菲涅耳镜 · 环带聚焦",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "50044aa77188b31cc9ebe1e36cba9575edd15cc27e8056f696ffbe538d6b538a",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.1758965253829956,
+    "尺度=0.73": 0.6211620569229126,
+    "0=0.5": 0.1793849766254425,
+    "0=1.5": 0.23959004878997803,
+    "1=0.5": 0.2999260127544403,
+    "1=1.5": 0.20208793878555298,
+    "2=0.5": 0.6100000143051147,
+    "2=1.5": 0.6100000143051147
+   }
+  },
+  "182": {
+   "name": "182  三棱镜 · 光束色散",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "96607bda6c67b63510cf861cef4df64edaf8cdd6be640f72e3f08a89a717dc46",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.7460529804229736,
+    "尺度=0.73": 0.9421799182891846,
+    "0=0.5": 0.5333251357078552,
+    "0=1.5": 0.5210204720497131,
+    "1=0.5": 0.6750892400741577,
+    "1=1.5": 0.5226307511329651,
+    "2=0.5": 0.9100000858306885,
+    "2=1.5": 0.9100000858306885
+   }
+  },
+  "183": {
+   "name": "183  牛顿环 · 接触点迁移",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "323691ea2e8ba2cfcfc04e9b9cdae364590fa718222db797a5f03a1d3fb3cf33",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.24924783408641815,
+    "尺度=0.73": 0.7846274971961975,
+    "0=0.5": 0.6638595461845398,
+    "0=1.5": 0.67280113697052,
+    "1=0.5": 0.30639222264289856,
+    "1=1.5": 0.30861079692840576,
+    "2=0.5": 0.692988932132721,
+    "2=1.5": 0.694233775138855
+   }
+  },
+  "184": {
+   "name": "184  柱面透镜阵列 · 线焦扫过",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "c87a446548e1a0247b477146a644751b1a69012b381068b5a1ee1245c5828cf0",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.6677385568618774,
+    "尺度=0.73": 0.8269120454788208,
+    "0=0.5": 0.7030000686645508,
+    "0=1.5": 0.7494667172431946,
+    "1=0.5": 0.5480829477310181,
+    "1=1.5": 0.42502695322036743,
+    "2=0.5": 0.5500000715255737,
+    "2=1.5": 0.5500000715255737
+   }
+  },
+  "185": {
+   "name": "185  衍射星芒 · 光阑旋转",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "2fa548aae9e59587fd99651b33a8e30f690fbd28823b5d9cbe5985e86561f53f",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.7289992570877075,
+    "尺度=0.73": 0.8462275862693787,
+    "0=0.5": 0.3955419659614563,
+    "0=1.5": 0.23801353573799133,
+    "1=0.5": 0.5216930508613586,
+    "1=1.5": 0.4358910620212555,
+    "2=0.5": 0.6331082582473755,
+    "2=1.5": 0.6331082582473755
+   }
+  },
+  "186": {
+   "name": "186  偏振应力片 · 等色线漂移",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "64f4af9a41524a9b5a9a85cb730ff51fe220c5b528696cbda430eb7b8c358a7d",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.22344863414764404,
+    "尺度=0.73": 0.8515530228614807,
+    "0=0.5": 0.7818283438682556,
+    "0=1.5": 0.7828388214111328,
+    "1=0.5": 0.4599791169166565,
+    "1=1.5": 0.4599650800228119,
+    "2=0.5": 0.6188536882400513,
+    "2=1.5": 0.6192877292633057
+   }
+  },
+  "187": {
+   "name": "187  针孔成像板 · 投影倒转",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "8c71f0967341280ac31128afbbfbf0638fb72473c6a123cadfa9bdf91d7a4bed",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.25798895955085754,
+    "尺度=0.73": 0.8499729633331299,
+    "0=0.5": 0.7912750244140625,
+    "0=1.5": 0.7803660035133362,
+    "1=0.5": 0.7806900143623352,
+    "1=1.5": 0.7806900143623352,
+    "2=0.5": 0.8455905914306641,
+    "2=1.5": 0.8529361486434937
+   }
+  },
+  "188": {
+   "name": "188  焦外光圈 · 景深拉移",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "57ab71aa2b6daf771c08292249297f9f6b11180da1ccf9e112c065b119bf4207",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.7756553888320923,
+     "xyz_peak": 0.037803083658218384,
+     "field_mean": 0.16278612613677979,
+     "xyz_mean": 0.001290355809032917,
+     "unequal_cases": [
+      "auto_1",
+      "auto_22",
+      "auto_31",
+      "auto_37",
+      "auto_61",
+      "auto_83",
+      "auto_98",
+      "auto_120",
+      "duration_240",
+      "manual_25",
+      "hold_a",
+      "hold_b",
+      "种子=2.37@37",
+      "种子=2.37@61",
+      "种子=2.37@83",
+      "尺度=0.73@37",
+      "尺度=0.73@61",
+      "尺度=0.73@83",
+      "0=0.5@37",
+      "0=0.5@61",
+      "0=0.5@83",
+      "0=1.5@37",
+      "0=1.5@61",
+      "0=1.5@83",
+      "1=0.5@37",
+      "1=0.5@61",
+      "1=0.5@83",
+      "1=1.5@37",
+      "1=1.5@61",
+      "1=1.5@83",
+      "2=0.5@37",
+      "2=0.5@61",
+      "2=0.5@83",
+      "2=1.5@37",
+      "2=1.5@61",
+      "2=1.5@83"
+     ],
+     "metadata_differences": [],
+     "exact": false
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.7628952264785767,
+    "尺度=0.73": 0.834996223449707,
+    "0=0.5": 0.7526337504386902,
+    "0=1.5": 0.6282870173454285,
+    "1=0.5": 0.7526239156723022,
+    "1=1.5": 0.7526337504386902,
+    "2=0.5": 0.7525961399078369,
+    "2=1.5": 0.7526156306266785
+   }
+  },
+  "189": {
+   "name": "189  双板液桥 · 颈缩断开",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "6d7895ee653fef8aac77fe554bc8ee35d05bf39ddb8c8195a99f5f33e32f9fb6",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.44266441464424133,
+    "尺度=0.73": 0.8391854166984558,
+    "0=0.5": 0.8396971821784973,
+    "0=1.5": 0.8466752767562866,
+    "1=0.5": 0.7100000381469727,
+    "1=1.5": 0.7100000381469727,
+    "2=0.5": 0.8415646553039551,
+    "2=1.5": 0.8396971821784973
+   }
+  },
+  "190": {
+   "name": "190  毛细管束 · 液柱爬升",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "79434c7f81cd0384339dff64825fe22711e35cc5b18522877b5aa3173e51bef7",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.3864492177963257,
+    "尺度=0.73": 0.8437185287475586,
+    "0=0.5": 0.8396088480949402,
+    "0=1.5": 0.8402543067932129,
+    "1=0.5": 0.6069804430007935,
+    "1=1.5": 0.6748465299606323,
+    "2=0.5": 0.8000000715255737,
+    "2=1.5": 0.8000000715255737
+   }
+  },
+  "191": {
+   "name": "191  凝胶色斑 · 染料扩散",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "de27619e9599acfc9ac84b9de4bef9fb4e9c8fa1c8614b0683d862cc894e0bf3",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.553925633430481,
+    "尺度=0.73": 0.9216600060462952,
+    "0=0.5": 0.7837585806846619,
+    "0=1.5": 0.7625558972358704,
+    "1=0.5": 0.20926779508590698,
+    "1=1.5": 0.16228491067886353,
+    "2=0.5": 0.6844315528869629,
+    "2=1.5": 0.673173725605011
+   }
+  },
+  "192": {
+   "name": "192  染料锋面 · 指状渗入",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "b73cf560e80b0ca623841bfd79336ef1ebb63fe694378bc7b5dcd218b4d9f004",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.6989405155181885,
+    "尺度=0.73": 0.7166833877563477,
+    "0=0.5": 0.7001000046730042,
+    "0=1.5": 0.7000999450683594,
+    "1=0.5": 0.6000000238418579,
+    "1=1.5": 0.6000000834465027,
+    "2=0.5": 0.6000000238418579,
+    "2=1.5": 0.6000000238418579
+   }
+  },
+  "193": {
+   "name": "193  离心分离管 · 沉淀分层",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "4ade6ba79c439754102a4e56e3dd294f098d7b5146b2037de04d9096cf5e3119",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.11464822292327881,
+    "尺度=0.73": 0.9112687110900879,
+    "0=0.5": 0.9148259162902832,
+    "0=1.5": 0.9115939140319824,
+    "1=0.5": 0.43000003695487976,
+    "1=1.5": 0.43000006675720215,
+    "2=0.5": 0.4295962154865265,
+    "2=1.5": 0.42566612362861633
+   }
+  },
+  "194": {
+   "name": "194  液滴撞池 · 冠缘拔高",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "d412510755f7210185a7e4c9770a0a181387a28b348d6d31756bcb0d9dc36f42",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.780439555644989,
+    "尺度=0.73": 0.9400569200515747,
+    "0=0.5": 0.8244350552558899,
+    "0=1.5": 0.8178809285163879,
+    "1=0.5": 0.4878004789352417,
+    "1=1.5": 0.5693243741989136,
+    "2=0.5": 0.7830781936645508,
+    "2=1.5": 0.7529479265213013
+   }
+  },
+  "195": {
+   "name": "195  盐晶方阵 · 枝状析出",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "0137db6a8ee8631ab0aa6a1b406c312912877ddde0d79cf0aa7d5384140e2700",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.25868600606918335,
+    "尺度=0.73": 0.7659053206443787,
+    "0=0.5": 0.7513772249221802,
+    "0=1.5": 0.7513772249221802,
+    "1=0.5": 0.44433847069740295,
+    "1=1.5": 0.32485172152519226,
+    "2=0.5": 0.7254493236541748,
+    "2=1.5": 0.5615765452384949
+   }
+  },
+  "196": {
+   "name": "196  层流槽 · 剪切错层",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "a0d6dee6aee626dd847988121d8d61cee06cccb9e0990bc4bfc0c2955329da4a",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.40798521041870117,
+    "尺度=0.73": 0.6785835027694702,
+    "0=0.5": 0.6071444749832153,
+    "0=1.5": 0.6033966541290283,
+    "1=0.5": 0.6179018020629883,
+    "1=1.5": 0.6098369359970093,
+    "2=0.5": 0.6284587383270264,
+    "2=1.5": 0.6128222942352295
+   }
+  },
+  "197": {
+   "name": "197  双缝波槽 · 干涉展宽",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "ad2992d2aa2ed3c398342c1e11b21e5f41500005c698ad23af5a2be0c97546c3",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.11415031552314758,
+    "尺度=0.73": 0.976108193397522,
+    "0=0.5": 0.9202703237533569,
+    "0=1.5": 0.9192330241203308,
+    "1=0.5": 0.9251075387001038,
+    "1=1.5": 0.9265193343162537,
+    "2=0.5": 0.9147270917892456,
+    "2=1.5": 0.9161515235900879
+   }
+  },
+  "198": {
+   "name": "198  方板驻波 · 节线聚砂",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "c0bb7d6f695cb9b1384586939c85123cc3f092dee23b99c1f4ff2969b740b4bf",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.23637613654136658,
+    "尺度=0.73": 0.5350465774536133,
+    "0=0.5": 0.4810726046562195,
+    "0=1.5": 0.4906840920448303,
+    "1=0.5": 0.4887034595012665,
+    "1=1.5": 0.4906840920448303,
+    "2=0.5": 0.13766628503799438,
+    "2=1.5": 0.12520712614059448
+   }
+  },
+  "199": {
+   "name": "199  鼓膜共振 · 节径翻转",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "aad6b630467f6d3c40cdd5b2f48903691c8762dcdc9331a31814e41355cccfa7",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.24741774797439575,
+    "尺度=0.73": 0.7919395565986633,
+    "0=0.5": 0.623844563961029,
+    "0=1.5": 0.623844563961029,
+    "1=0.5": 0.5475262403488159,
+    "1=1.5": 0.5944846868515015,
+    "2=0.5": 0.297421395778656,
+    "2=1.5": 0.534608006477356
+   }
+  },
+  "200": {
+   "name": "200  弦上波包 · 反射返程",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "384f7be907799990c92e3d668bfc7ab36ed9938da3cb05bdd4ef988db8056c0b",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.07333661615848541,
+    "尺度=0.73": 0.8747371435165405,
+    "0=0.5": 0.8656826019287109,
+    "0=1.5": 0.858989953994751,
+    "1=0.5": 0.8656826019287109,
+    "1=1.5": 0.8656826019287109,
+    "2=0.5": 0.8656826019287109,
+    "2=1.5": 0.8682167530059814
+   }
+  },
+  "201": {
+   "name": "201  多普勒波前 · 波纹压缩",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "8721ec01858bc43e177cd13d34c7b1d1de4a7e9e8b7a1f3376d39c8e6167db5c",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.19755500555038452,
+    "尺度=0.73": 0.8524943590164185,
+    "0=0.5": 0.8601654767990112,
+    "0=1.5": 0.8353669047355652,
+    "1=0.5": 0.5899840593338013,
+    "1=1.5": 0.5899949073791504,
+    "2=0.5": 0.29499953985214233,
+    "2=1.5": 0.29499953985214233
+   }
+  },
+  "202": {
+   "name": "202  抛物反射器 · 回声聚点",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "c52870faa45824de4d46811ccdbcea45ba873bd1f4cbd3e3e6db7ce0ebf9e54c",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.05364733934402466,
+    "尺度=0.73": 0.8240834474563599,
+    "0=0.5": 0.7468475103378296,
+    "0=1.5": 0.6724361181259155,
+    "1=0.5": 0.6241547465324402,
+    "1=1.5": 0.39897334575653076,
+    "2=0.5": 0.8060280680656433,
+    "2=1.5": 0.7922930121421814
+   }
+  },
+  "203": {
+   "name": "203  扭摆阵列 · 相位追赶",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "6aa6affe2c16baa95a11fc6086ff2007b37aac0cfb0df1cafc1dd20b592e0205",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.758914053440094,
+     "xyz_peak": 0.032127320766448975,
+     "field_mean": 0.08113716542720795,
+     "xyz_mean": 0.00037139898631721735,
+     "unequal_cases": [
+      "auto_1",
+      "auto_22",
+      "auto_31",
+      "auto_37",
+      "auto_61",
+      "auto_83",
+      "auto_98",
+      "auto_120",
+      "duration_240",
+      "manual_25",
+      "hold_a",
+      "hold_b",
+      "种子=2.37@37",
+      "种子=2.37@61",
+      "种子=2.37@83",
+      "尺度=0.73@37",
+      "尺度=0.73@61",
+      "尺度=0.73@83",
+      "0=0.5@37",
+      "0=0.5@61",
+      "0=0.5@83",
+      "0=1.5@37",
+      "0=1.5@61",
+      "0=1.5@83",
+      "1=0.5@37",
+      "1=0.5@61",
+      "1=0.5@83",
+      "1=1.5@37",
+      "1=1.5@61",
+      "1=1.5@83",
+      "2=0.5@37",
+      "2=0.5@61",
+      "2=0.5@83",
+      "2=1.5@37",
+      "2=1.5@61",
+      "2=1.5@83"
+     ],
+     "metadata_differences": [],
+     "exact": false
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.06559088081121445,
+    "尺度=0.73": 0.8247665762901306,
+    "0=0.5": 0.7799999713897705,
+    "0=1.5": 0.7799999713897705,
+    "1=0.5": 0.5500000715255737,
+    "1=1.5": 0.550000011920929,
+    "2=0.5": 0.7799999713897705,
+    "2=1.5": 0.7799999713897705
+   }
+  },
+  "204": {
+   "name": "204  音叉谐振 · 拍频明灭",
+   "finite": true,
+   "vertices": 1089,
+   "array_sha256": "4083302f0464dc55f9e3647a7eb3283c7c41cef720967ee2976e1e66d15cc5e4",
+   "parameter_count": 10,
+   "checks": {
+    "old": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    },
+    "split": {
+     "field_peak": 0.0,
+     "xyz_peak": 0.0,
+     "field_mean": 0.0,
+     "xyz_mean": 0.0,
+     "unequal_cases": [],
+     "metadata_differences": [],
+     "exact": true
+    }
+   },
+   "timing_errors": {
+    "duration": 0.0,
+    "manual": 0.0,
+    "hold": 0.0,
+    "hold_vs_frame61": 0.0
+   },
+   "control_response": {
+    "种子=2.37": 0.09721344709396362,
+    "尺度=0.73": 0.834290623664856,
+    "0=0.5": 0.9313766956329346,
+    "0=1.5": 0.9505043029785156,
+    "1=0.5": 0.3500232696533203,
+    "1=1.5": 0.3500484824180603,
+    "2=0.5": 0.6041733622550964,
+    "2=1.5": 0.6139674782752991
+   }
+  }
+ },
+ "failures": [],
+ "combined_asset_count": 836,
+ "summary": {
+  "panels": 64,
+  "mesh_evaluations": 2304,
+  "parameters": 640,
+  "control_tests": 512,
+  "max_timing_error": 0.0,
+  "passed": true,
+  "different_from_old": [
+   143,
+   147,
+   151,
+   167,
+   170,
+   188,
+   203
+  ],
+  "different_from_split": []
+ }
+}

@@ -6,7 +6,7 @@ root=Path(__file__).resolve().parents[1]
 def digest(buf):return hashlib.sha256(buf).hexdigest()
 def main(src,dest):
     checks={k:h for h,k in (line.split('  ',1) for line in (root/'SHA256SUMS.txt').read_text().splitlines())}
-    assert digest(src.read_bytes())==checks['NoiseLab-4.0.1.zip'],'Unexpected release data'
+    assert digest(src.read_bytes())==checks['NoiseLab-4.0.2.zip'],'Unexpected release data'
     assert not dest.exists(),'Provide an unused output name'
     addon=root/'addon'
     local={p.relative_to(addon).as_posix():p for p in addon.rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix not in ('.pyc','.blend1')}

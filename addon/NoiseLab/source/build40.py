@@ -40,8 +40,32 @@ def make_field(i,geo):
     for j in map(int,r[5].split('+')):
         group=bpy.data.node_groups[name(j,geo)]
         sample=v
+        # BEGIN E402 site sampling
+        if j==15 and i==143:
+            # One glaze bias per octagon. Joined diamond corners never use it.
+            sample=vec(.383*floor(2.65*u)+.09,.361*floor(2.65*y)+.08,.121)
+        if j==15 and i==147:
+            sample=vec(.383*floor(2.25*u/a)+.09,.361*floor(2.25*y/a)+.08,.121)
+        if i==151 and j in (8,15):
+            # Quantization applies to the pin finish, not a screen-space grid.
+            sample=vec(.383*floor(5.75*u)+.09,.378,.121)
+        if j==15 and i==167:
+            hx,hy,cx,cy=importlib.import_module('extra_ef').wax_site(u,y,a)
+            sample=vec(.391*cx+.091,.321*cy+.081,.121)
+            mod['wax_site']=(hx,hy,cx,cy)
+        if j==15 and i==170:
+            # The liquid has no independent cells. 15 chooses one phase per
+            # seed; its modulation by the smooth field 01 stays continuous.
+            sample=vec(.329,.72,.113)
+        # END E402 site sampling
         # 211 uses the stepped module to choose a seed-dependent value for
         # the whole silhouette. A stepped spatial field made isolated tiles.
+        if i==188 and j==15:
+            # The depth randomizer must remain constant over an entire emitter.
+            sample=vec(floor(2.83*u)+.37,floor(2.83*y)+.61,.193)
+        if i==203 and j==15:
+            # One background bias for the array, without spatial tiling.
+            sample=vec(.329,.72,.113)
         if i==211 and j==8:sample=vec(.317,.731,.281)
         if i==247 and j==15:
             # Jittered pigment sites in a rotated, slightly warped domain.

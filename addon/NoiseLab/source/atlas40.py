@@ -15,7 +15,7 @@ for family in [a for a in sys.argv[1:] if a!='--targeted'] or 'EFGH':
     meta=[]
     board=Image.new('RGB',(2280,1460),'#0c121c')
     draw=ImageDraw.Draw(board)
-    draw.text((38,29),'NoiseLab  /  4.0.1     '+rows[0][1],font=bold,fill='#edf7f3')
+    draw.text((38,29),'NoiseLab  /  4.0.2     '+rows[0][1],font=bold,fill='#edf7f3')
     draw.text((2240,57),f'{rows[0][0]} — {rows[-1][0]}    /    32',font=small,anchor='rm',fill='#a0efd2')
     for j in range(4):
         with Image.open(work/('v'+family)/('still%d.png'%j)) as im:
@@ -26,7 +26,7 @@ for family in [a for a in sys.argv[1:] if a!='--targeted'] or 'EFGH':
                 r=rows[j*8+m]
                 v=np.array(tile).astype('f')
                 meta.append([round(float(v.mean()),2),round(float(v.std((0,1)).max()),2),r[0]])
-                if not targets or r[0] in ('211','247'):
+                if not targets or r[0] in ('143','147','151','167','170','188','203','211','247'):
                     tile.save(output/(r[0]+'.png'),compress_level=4)
                 else:
                     tile=Image.open(output/(r[0]+'.png')).convert('RGB')

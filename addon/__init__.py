@@ -423,7 +423,7 @@ def draw_library(context,layout):
 
 class NL40_PT_Viewport(bpy.types.Panel):
     bl_idname='NL40_PT_Viewport'
-    bl_label='NoiseLab  4.0.1'
+    bl_label='NoiseLab  4.0.2'
     bl_space_type='VIEW_3D'
     bl_region_type='UI'
     bl_category='NoiseLab'
@@ -431,7 +431,7 @@ class NL40_PT_Viewport(bpy.types.Panel):
 
 class NL40_PT_Nodes(bpy.types.Panel):
     bl_idname='NL40_PT_Nodes'
-    bl_label='NoiseLab  4.0.1'
+    bl_label='NoiseLab  4.0.2'
     bl_space_type='NODE_EDITOR'
     bl_region_type='UI'
     bl_category='NoiseLab'
