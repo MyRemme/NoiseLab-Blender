@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "noiselab_assets"
+version = "4.0.1"
+name = "NoiseLab"
+tagline = "Browse 268 procedural looks, animated effects and NPR shaders"
+maintainer = "NoiseLab"
+type = "add-on"
+tags = ["3D View", "Node", "Material", "Geometry Nodes"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read bundled Blender assets, thumbnails and the local gallery"
